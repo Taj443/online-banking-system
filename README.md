@@ -34,7 +34,7 @@ Windows/Linux/macOS operating system
 Installation
 Clone the repository
 
-git clone https://github.com/Tamanna20047/online-banking-system.git
+git clone https://github.com/Taj443/online-banking-system
 cd online-banking-system
 Compile the project
 
